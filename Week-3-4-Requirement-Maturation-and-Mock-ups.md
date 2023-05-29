@@ -28,14 +28,14 @@ A story or memory is a text shared by a member.
 2.6.	The user shall access the platform as a member after verification code is matched with the send one.
 
 ## 3.	Search
-3.1.	A user shall be able to search and filter published stories by using story name or publisher’s nickname or related city or relevant date or radius of a geolocation.
+3.1.	A user shall be able to search and filter published stories by using story name or publisher’s nickname or relevant date or radius of a geolocation.
 
 3.2.	A user shall be able to select sorting of the published stories.
 
 3.3.	If the search result is more than 10 stories, the platform shall divide it to pages.
 
 ## 4.	Story
-4.1.	A story shall contain title, marked geolocation, city name, share’s nickname, mentioned date interval and created date.
+4.1.	A story shall contain title, marked geolocation, share’s nickname, mentioned date interval and created date.
 
 4.2.	A story shall contain a maximum of 5000 characters.
 
@@ -64,6 +64,10 @@ A story or memory is a text shared by a member.
 4.14.	An admin shall be able to delete a story.
 
 4.15.	An admin shall be able to delete a comment.
+
+4.16.   A member shall be able to select date resolution for their stories.
+
+4.17.   Date resolution of a story shall be single date, date interval, single month, single year, season or decade.
 
 ## 5.	Member Profile
 5.1.	A member shall be able to see how many likes are given to stories.
